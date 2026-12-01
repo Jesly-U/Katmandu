@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación - Katmandú</title>
+    <link rel="stylesheet" href="css/estilo_index.css">
+    <script src="js/evaluacion.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="portada">
+            <h1>Evaluación sobre Katmandú</h1>
+            <img src="imagenes/img_principal.jpg" alt="Imagen de Katmandú" class="header-image">
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="evaluacion.html">Evaluación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="seccion-evaluacion">
+            <h2>¡Pon a prueba tus conocimientos!</h2>
+            <p>
+                Responde las siguientes preguntas para comprobar
+                cuánto aprendiste sobre Katmandú y Nepal.
+            </p>
+
+            <form id="formulario-evaluacion" class="form-evaluacion">
+
+                <fieldset class="pregunta">
+                    <legend>1. ¿Cuál es la capital de Nepal?</legend>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta1" value="a">
+                        Pokhara
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta1" value="b">
+                        Katmandú
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta1" value="c">
+                        Lalitpur
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta1" value="d">
+                        Chitwan
+                    </label>
+                </fieldset>
+
+                <fieldset class="pregunta">
+                    <legend>2. ¿Qué cordillera se encuentra al norte de Nepal?</legend>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta2" value="a">
+                        Los Andes
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta2" value="b">
+                        Los Alpes
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta2" value="c">
+                        El Himalaya
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta2" value="d">
+                        Los Pirineos
+                    </label>
+                </fieldset>
+
+                <fieldset class="pregunta">
+                    <legend>3. ¿Cuáles son las dos religiones predominantes en Katmandú?</legend>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta3" value="a">
+                        Cristianismo e islam
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta3" value="b">
+                        Hinduismo y budismo
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta3" value="c">
+                        Judaísmo y budismo
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta3" value="d">
+                        Islam e hinduismo
+                    </label>
+                </fieldset>
+
+                <fieldset class="pregunta">
+                    <legend>4. ¿Cómo se llama el famoso barrio turístico de Katmandú?</legend>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta4" value="a">
+                        Thamel
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta4" value="b">
+                        Nagarkot
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta4" value="c">
+                        Langtang
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta4" value="d">
+                        Chitwan
+                    </label>
+                </fieldset>
+
+                <fieldset class="pregunta">
+                    <legend>5. ¿Cuál es uno de los platos tradicionales de Nepal?</legend>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta5" value="a">
+                        Sushi
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta5" value="b">
+                        Pizza
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta5" value="c">
+                        Momos
+                    </label>
+
+                    <label class="opcion">
+                        <input type="radio" name="pregunta5" value="d">
+                        Tacos
+                    </label>
+                </fieldset>
+
+                <button type="submit" class="boton-enviar">Enviar respuestas</button>
+
+            </form>
+
+            <div id="resultado" class="resultado" aria-live="polite"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Katmandú. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/evaluacion.js"></script> 
+    
+</body>
+</html>
